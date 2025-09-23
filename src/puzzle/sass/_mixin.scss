@@ -1,0 +1,21 @@
+@mixin page-width($w) {
+  width: $w;
+  margin-inline: auto;
+}
+
+@mixin row($gap) {
+  display: flex;
+  gap: $gap;
+}
+
+@mixin at-top-right($top, $right) {
+  position: absolute;
+  top: $top;
+  right: $right;
+}
+
+@mixin fixed-box($w, $h, $radius: 0) {
+  width: $w;
+  height: $h;
+  border-radius: $radius;
+}
