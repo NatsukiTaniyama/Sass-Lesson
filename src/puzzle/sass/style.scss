@@ -1,0 +1,68 @@
+@use 'variable' as *;
+@use 'mixin';
+
+* { box-sizing: border-box; }
+body { margin: 0; background: #000; }
+
+.page { @include mixin.page-width($page-w); }
+
+.pzl-header {
+  position: relative;
+  @include mixin.fixed-box($page-w, $header-h);
+  background: $clr-header;
+
+  &__tray {
+    @include mixin.at-top-right($space-20, $space-20);
+    background: $clr-white;
+    padding: 8px;
+  }
+
+  &__dots { @include mixin.row($gap-10); }
+
+  &__dot {
+    @include mixin.fixed-box($dot-size, $dot-size);
+    @each $name, $color in $palette {
+      &--#{$name} { background: $color; }
+    }
+  }
+}
+
+.pzl-middle { display: flex; }
+
+.pzl-sidebar {
+  @include mixin.fixed-box($sidebar-w, $main-h);
+  background: $clr-sidebar;
+}
+
+.pzl-main {
+  position: relative;
+  @include mixin.fixed-box($main-w, $main-h);
+  background: $clr-main;
+
+  &__stack {
+    position: absolute;
+    top: $inset-top;
+    left: $inset-left;
+    display: flex;
+    flex-direction: column;
+    gap: $gap-10;
+  }
+
+  &__card {
+    border: $card-border solid $clr-white;
+    padding: 0;
+    width: $bar-w + $card-border * 2;
+  }
+
+  &__bar {
+    @include mixin.fixed-box($bar-w, $bar-h, 2px);
+    @each $name, $color in $palette {
+      &--#{$name} { background: $color; }
+    }
+  }
+}
+
+.pzl-footer {
+  @include mixin.fixed-box($page-w, $footer-h);
+  background: $clr-footer;
+}

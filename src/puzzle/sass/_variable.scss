@@ -1,8 +1,34 @@
 $white: #fff;
-$classNames: 'purple', 'orange', 'blue';
-$buttonColor: #a9004b, #ff863f, #0000ff;
-
-$navy: #141f40;
+$navy:  #141f40;
 $green: #80bfa8;
-$red: #8c2727;
+$red:   #8c2727;
 $brown: #d98d30;
+
+$clr-white:  $white;
+$clr-header: $navy;
+$clr-sidebar:$green;
+$clr-main:   $red;
+$clr-footer: $brown;
+
+$page-w:   400px;
+$header-h: 100px;
+$sidebar-w:150px;
+$main-w:   250px;
+$main-h:   250px;
+$footer-h: 100px;
+
+$gap-10:     10px;
+$space-20:   20px;
+$inset-top:  40px;
+$inset-left: 40px;
+$card-border:5px;
+
+$dot-size: 40px;
+$bar-h:    40px;
+$bar-w:   140px;
+
+$palette: (
+  purple: #a9004b,
+  orange: #ff863f,
+  blue:   #0000ff
+);

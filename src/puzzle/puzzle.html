@@ -1,11 +1,33 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Sass puzzle</title>
 </head>
 <body>
+  <div class="page">
+    <header class="pzl-header">
+      <div class="pzl-header__tray">
+        <div class="pzl-header__dots">
+          <div class="pzl-header__dot pzl-header__dot--purple"></div>
+          <div class="pzl-header__dot pzl-header__dot--orange"></div>
+          <div class="pzl-header__dot pzl-header__dot--blue"></div>
+        </div>
+      </div>
+    </header>
+    <section class="pzl-middle">
+      <aside class="pzl-sidebar"></aside>
+      <main class="pzl-main">
+        <div class="pzl-main__stack">
+          <div class="pzl-main__card"><div class="pzl-main__bar pzl-main__bar--purple"></div></div>
+          <div class="pzl-main__card"><div class="pzl-main__bar pzl-main__bar--orange"></div></div>
+          <div class="pzl-main__card"><div class="pzl-main__bar pzl-main__bar--blue"></div></div>
+        </div>
+      </main>
+    </section>
+    <footer class="pzl-footer"></footer>
+  </div>
   <script type="module" src="./js/index.js"></script>
 </body>
 </html>
